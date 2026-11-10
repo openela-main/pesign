@@ -6,7 +6,7 @@
 Name:    pesign
 Summary: Signing utility for UEFI binaries
 Version: 116
-Release: 6%{?dist}
+Release: 8%{?dist}
 License: GPL-2.0-only
 URL:     https://github.com/rhboot/pesign
 
@@ -162,6 +162,14 @@ certutil -d %{_sysconfdir}/pki/pesign/ -X -L > /dev/null
 %{python3_sitelib}/mockbuild/plugins/pesign.*
 
 %changelog
+* Tue Jul 07 2026 Marta Lewandowska <mlewando@redhat.com> - 116-8
+- Move gating tests correctly to TF
+  Resolves: RHEL-190540
+
+* Tue Jun 30 2026 Marta Lewandowska <mlewando@redhat.com> - 116-7
+- Move gating tests to Testing Farm
+  Resolves: RHEL-190540
+
 * Tue Oct 29 2024 Troy Dawson <tdawson@redhat.com>
 - Bump release for October 2024 mass rebuild:
   Resolves: RHEL-64018
